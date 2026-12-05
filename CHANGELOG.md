@@ -2,6 +2,16 @@
 
 All notable changes to the "status-bar-param" extension will be documented in this file.
 
+## [1.10.3]
+
+### Security
+
+- Updated bundled `fast-uri` from 3.1.8 to 3.1.9 to fix four URI parsing and normalization vulnerabilities (GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-xhq7-xmqj-769h, GHSA-333x-w4r6-6crp).
+
+### Internal
+
+- Updated development and publishing dependencies, including Windows security fixes in `cross-spawn` 7.1.2.
+
 ## [1.10.2]
 
 ### Security
