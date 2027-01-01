@@ -16,7 +16,7 @@ permissions:
   contents: write # required to create the GitHub Release
 
 jobs:
-  # Publish gate: the full CI (all OSes, integration, remote, package) on exactly
+  # Publish gate: the full CI (Linux, Windows, integration, remote, package) on exactly
   # the tagged commit, so a tag cannot publish ahead of a red matrix.
   ci:
     uses: ./.github/workflows/ci.yml

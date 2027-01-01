@@ -43,8 +43,8 @@ Notes:
   hand-edited, re-sync the lock before tagging with
   `npm version <x.y.z> --allow-same-version --no-git-tag-version`, then commit
   both files and tag manually.
-- The release workflow runs the full CI (`ci.yml`, every OS plus integration,
-  remote smoke and packaging) on the tagged commit and publishes only if all of
+- The release workflow runs the full CI (`ci.yml`: Linux, Windows,
+  integration, remote smoke and packaging) on the tagged commit and publishes only if all of
   it passes, then fast-forwards `master` to the tag.
 - Publishing needs the `VSCE_PAT` and `OVSX_PAT` repository secrets.
 
